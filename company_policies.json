@@ -1,0 +1,107 @@
+[
+  {
+    "company": "Apex Systems (SDE)",
+    "role": "Software Development Engineer",
+    "min_cgpa": 7.5,
+    "min_tenth_pct": 70.0,
+    "min_twelfth_pct": 70.0,
+    "max_active_backlogs": 0,
+    "max_history_backlogs": 2,
+    "allowed_branches": [
+      "CSE",
+      "IT",
+      "ECE"
+    ],
+    "min_coding_score": 65.0,
+    "min_attendance_pct": 75.0,
+    "min_internships": 0,
+    "max_gap_years": 1,
+    "weights": {
+      "cgpa": 0.3,
+      "coding": 0.35,
+      "academics": 0.15,
+      "internships": 0.12,
+      "attendance": 0.08
+    }
+  },
+  {
+    "company": "Nexus Data Labs",
+    "role": "Data Scientist / Analyst",
+    "min_cgpa": 8.0,
+    "min_tenth_pct": 75.0,
+    "min_twelfth_pct": 75.0,
+    "max_active_backlogs": 0,
+    "max_history_backlogs": 1,
+    "allowed_branches": [
+      "CSE",
+      "IT",
+      "ECE",
+      "EEE"
+    ],
+    "min_coding_score": 70.0,
+    "min_attendance_pct": 80.0,
+    "min_internships": 1,
+    "max_gap_years": 1,
+    "weights": {
+      "cgpa": 0.28,
+      "coding": 0.3,
+      "academics": 0.15,
+      "internships": 0.19,
+      "attendance": 0.08
+    }
+  },
+  {
+    "company": "Vanguard CoreTech",
+    "role": "Hardware & Systems Engineer",
+    "min_cgpa": 7.0,
+    "min_tenth_pct": 65.0,
+    "min_twelfth_pct": 65.0,
+    "max_active_backlogs": 1,
+    "max_history_backlogs": 4,
+    "allowed_branches": [
+      "ECE",
+      "EEE",
+      "MECH",
+      "CSE"
+    ],
+    "min_coding_score": 50.0,
+    "min_attendance_pct": 75.0,
+    "min_internships": 0,
+    "max_gap_years": 2,
+    "weights": {
+      "cgpa": 0.35,
+      "coding": 0.2,
+      "academics": 0.2,
+      "internships": 0.15,
+      "attendance": 0.1
+    }
+  },
+  {
+    "company": "Horizon Consulting",
+    "role": "Associate Business Analyst",
+    "min_cgpa": 6.5,
+    "min_tenth_pct": 60.0,
+    "min_twelfth_pct": 60.0,
+    "max_active_backlogs": 2,
+    "max_history_backlogs": 5,
+    "allowed_branches": [
+      "CSE",
+      "IT",
+      "ECE",
+      "EEE",
+      "MECH",
+      "CIVIL"
+    ],
+    "min_coding_score": 40.0,
+    "min_attendance_pct": 70.0,
+    "min_internships": 0,
+    "max_gap_years": 2,
+    "weights": {
+      "cgpa": 0.3,
+      "coding": 0.15,
+      "academics": 0.25,
+      "internships": 0.2,
+      "attendance": 0.1
+    }
+  }
+]
